@@ -1,5 +1,7 @@
-class Solution {
-    public void sortColors(int[] nums) {
+class Solution 
+{
+    public void sortColors(int[] nums) 
+    {
         int r = 0;
         int w = 0;
         int b = nums.length - 1;
